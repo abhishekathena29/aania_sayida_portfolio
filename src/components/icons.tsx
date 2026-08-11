@@ -1,0 +1,97 @@
+export function Diamond({ color = 'var(--coral)' }: { color?: string }) {
+  return (
+    <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+      <path d="M5 0 L10 5 L5 10 L0 5 Z" fill={color} />
+    </svg>
+  )
+}
+
+export function Sparkle({
+  size = 18,
+  color = 'var(--mustard)',
+  className,
+}: {
+  size?: number
+  color?: string
+  className?: string
+}) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      className={className}
+    >
+      <path
+        d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"
+        fill={color}
+      />
+    </svg>
+  )
+}
+
+export function Star({ size = 14, color = 'var(--coral)' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z"
+        fill={color}
+      />
+    </svg>
+  )
+}
+
+export function MunIcon({ size = 26, color = 'var(--green)' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="9.5" stroke={color} strokeWidth="1.6" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="4" stroke={color} strokeWidth="1.4" />
+      <line x1="2.5" y1="12" x2="21.5" y2="12" stroke={color} strokeWidth="1.4" />
+      <line x1="12" y1="2.5" x2="12" y2="21.5" stroke={color} strokeWidth="1.4" />
+    </svg>
+  )
+}
+
+export function MusicIcon({ size = 26, color = 'var(--green)' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M9 17V4.6L20 3v11.4"
+        stroke={color}
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="6" cy="17.5" r="3" stroke={color} strokeWidth="1.6" />
+      <circle cx="17" cy="14.5" r="3" stroke={color} strokeWidth="1.6" />
+    </svg>
+  )
+}
+
+export function TennisIcon({ size = 26, color = 'var(--green)' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="9.5" stroke={color} strokeWidth="1.6" />
+      <path
+        d="M4 6c2.5 2.5 2.5 9.5 0 12M20 6c-2.5 2.5-2.5 9.5 0 12"
+        stroke={color}
+        strokeWidth="1.4"
+      />
+    </svg>
+  )
+}
+
+export function BaseballIcon({ size = 26, color = 'var(--green)' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="9.5" stroke={color} strokeWidth="1.6" />
+      <path
+        d="M6 4c2.4 3 2.4 13 0 16M18 4c-2.4 3-2.4 13 0 16"
+        stroke={color}
+        strokeWidth="1.2"
+        fill="none"
+      />
+    </svg>
+  )
+}
