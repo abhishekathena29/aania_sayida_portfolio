@@ -1,3 +1,53 @@
+export function ArrowLeft({ size = 16, color = 'currentColor' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M15 5L8 12L15 19"
+        stroke={color}
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function ArrowRight({ size = 16, color = 'currentColor' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M9 5L16 12L9 19"
+        stroke={color}
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function MailIcon({ size = 16, color = 'currentColor' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" stroke={color} strokeWidth="1.6" />
+      <path d="M4 6.5L12 13L20 6.5" stroke={color} strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+export function CopyIcon({ size = 15, color = 'currentColor' }: { size?: number; color?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="8.5" y="8.5" width="12" height="12" rx="2.5" stroke={color} strokeWidth="1.6" />
+      <path
+        d="M15.5 8.5V6.5C15.5 5.4 14.6 4.5 13.5 4.5H5.5C4.4 4.5 3.5 5.4 3.5 6.5V14.5C3.5 15.6 4.4 16.5 5.5 16.5H7.5"
+        stroke={color}
+        strokeWidth="1.6"
+      />
+    </svg>
+  )
+}
+
 export function Diamond({ color = 'var(--coral)' }: { color?: string }) {
   return (
     <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
